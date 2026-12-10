@@ -1620,8 +1620,8 @@ class CatalogConsumer(RMQC):
                             aggregation_id=aggregation.id,
                         )
                         # defer update to do as a bulk update later
-                        modify_location_list.append(location)
                         self.catalog.defer(location)
+                        modify_location_list.append(location)
                     else:
                         location = self.catalog.create_location(
                             file_=f,
