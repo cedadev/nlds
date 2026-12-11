@@ -40,8 +40,8 @@ object "**File**" as file {
     path_type [STRING]
     link_path [STRING]
     size [INT]
-    user [STRING]
-    group [STRING]
+    user [INT]
+    group [INT]
     file_permissions [INT]
 }
 
